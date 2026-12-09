@@ -1,0 +1,5 @@
+/Users/hashishyamsani/Desktop/HASHISH/.utmp/RelWithDebInfo/4w4h6r45/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/hashishyamsani/Desktop/HASHISH/.utmp/RelWithDebInfo/4w4h6r45/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/hashishyamsani/Desktop/HASHISH/.utmp/RelWithDebInfo/4w4h6r45/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/hashishyamsani/Desktop/HASHISH/.utmp/RelWithDebInfo/4w4h6r45/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/hashishyamsani/Desktop/HASHISH/.utmp/RelWithDebInfo/4w4h6r45/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
